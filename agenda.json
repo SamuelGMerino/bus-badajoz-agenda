@@ -1,0 +1,54 @@
+{
+  "sabado": "2026-12-12",
+  "actualizado": "2026-12-10T07:55:00Z",
+  "eventos": [
+    {
+      "tipo": "evento",
+      "titulo": "XXVIII Encuentro de Corales Hermano Daniel",
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13",
+      "hora": "19:30",
+      "lugar": "Teatro López de Ayala",
+      "lugarId": "teatro-lopez-de-ayala",
+      "fuente": "https://www.teatrolopezdeayala.es"
+    },
+    {
+      "tipo": "evento",
+      "titulo": "13º Trofeo de Fútbol de Navidad FMD",
+      "desde": "2026-12-12",
+      "hasta": "2026-12-12",
+      "hora": "09:00",
+      "lugar": "Instalaciones Deportivas Municipales de El Vivero",
+      "precio": "Solidario (tickets del Banco de Alimentos)",
+      "fuente": "https://www.aytobadajoz.es/es/ayto/noticias/noticia/60577/el-trofeo-de-ftbol-de-navidad-de-la-fmd-celebra-este-sbado-su-13-edicin-con-novedades-y-solidaridad"
+    },
+    {
+      "tipo": "evento",
+      "titulo": "Taller «Decora tu bola de Navidad»",
+      "desde": "2026-12-12",
+      "hasta": "2026-12-12",
+      "lugar": "Biblioteca Pública del Estado (Sala Vicente Barrantes)",
+      "completo": true,
+      "fuente": "https://www.bibliotecaspublicas.es/badajoz"
+    },
+    {
+      "tipo": "evento",
+      "titulo": "MUBA: colección permanente",
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13",
+      "hora": "10:00",
+      "lugar": "Museo de Bellas Artes (MUBA)",
+      "lugarId": "museo-bellas-artes",
+      "precio": "Gratis",
+      "fuente": "https://muba.badajoz.es/horario.html"
+    },
+    {
+      "tipo": "exposicion",
+      "titulo": "Belén Monumental y Dioramas de Navidad",
+      "desde": "2026-12-04",
+      "hasta": "2027-01-05",
+      "lugar": "Museo de la Ciudad «Luis de Morales»",
+      "fuente": "https://www.aytobadajoz.es/es/ayto/agenda/evento/60541/exposicion-belen-monumental-y-dioramas-de-navidad"
+    }
+  ]
+}

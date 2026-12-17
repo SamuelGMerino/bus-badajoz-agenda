@@ -1,41 +1,67 @@
 {
-  "sabado": "2026-12-12",
-  "actualizado": "2026-12-10T07:55:00Z",
+  "sabado": "2026-12-19",
+  "actualizado": "2026-12-17T07:54:14Z",
   "eventos": [
     {
       "tipo": "evento",
-      "titulo": "XXVIII Encuentro de Corales Hermano Daniel",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
-      "hora": "19:30",
+      "titulo": "Furriones · Concierto de Navidad 2026",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-19",
+      "hora": "20:00",
       "lugar": "Teatro López de Ayala",
       "lugarId": "teatro-lopez-de-ayala",
       "fuente": "https://www.teatrolopezdeayala.es"
     },
     {
       "tipo": "evento",
-      "titulo": "13º Trofeo de Fútbol de Navidad FMD",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-12",
-      "hora": "09:00",
-      "lugar": "Instalaciones Deportivas Municipales de El Vivero",
-      "precio": "Solidario (tickets del Banco de Alimentos)",
-      "fuente": "https://www.aytobadajoz.es/es/ayto/noticias/noticia/60577/el-trofeo-de-ftbol-de-navidad-de-la-fmd-celebra-este-sbado-su-13-edicin-con-novedades-y-solidaridad"
+      "titulo": "XXXIII Festival de Navidad ADICOREDEX (12:00 y 19:00)",
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20",
+      "hora": "12:00",
+      "lugar": "Teatro López de Ayala",
+      "lugarId": "teatro-lopez-de-ayala",
+      "fuente": "https://www.teatrolopezdeayala.es"
     },
     {
       "tipo": "evento",
-      "titulo": "Taller «Decora tu bola de Navidad»",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-12",
+      "titulo": "Belén Viviente del Santo Entierro",
+      "desde": "2026-12-18",
+      "hasta": "2026-12-19",
+      "lugar": "Atrio de la Iglesia de San Agustín",
+      "lugarId": "parroquia-de-san-agustin",
+      "fuente": "https://www.aytobadajoz.es/es/ayto/agenda/evento/60609/beln-viviente-del-santo-entierro-de-badajoz"
+    },
+    {
+      "tipo": "evento",
+      "titulo": "Taller familiar de macetas navideñas",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-19",
+      "hora": "11:00",
+      "lugar": "Biblioteca Municipal Santa Ana",
+      "fuente": "https://redbibliotecasmunicipalesbadajoz.es"
+    },
+    {
+      "tipo": "evento",
+      "titulo": "Taller creativo «Tarjetas navideñas»",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-19",
       "lugar": "Biblioteca Pública del Estado (Sala Vicente Barrantes)",
       "completo": true,
       "fuente": "https://www.bibliotecaspublicas.es/badajoz"
     },
     {
       "tipo": "evento",
+      "titulo": "Mercados navideños",
+      "desde": "2026-11-26",
+      "hasta": "2027-01-05",
+      "lugar": "Paseo de San Francisco y Plaza Alta",
+      "fuente": "https://www.aytobadajoz.es/es/ayto/agenda/evento/60605/mercados-navideos"
+    },
+    {
+      "tipo": "evento",
       "titulo": "MUBA: colección permanente",
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
       "hora": "10:00",
       "lugar": "Museo de Bellas Artes (MUBA)",
       "lugarId": "museo-bellas-artes",

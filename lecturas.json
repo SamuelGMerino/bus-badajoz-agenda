@@ -1,0 +1,136 @@
+{
+  "actualizado": "2026-12-19T18:02:40Z",
+  "lecturas": [
+    {
+      "id": "avutardas",
+      "titulo": "Las avutardas que migran, en peligro por los cables",
+      "texto": "La avutarda común, que puede pesar hasta 18 kg, es una de las aves voladoras más pesadas. En verano, una parte de los machos migra hacia el norte y otros no se mueven de su zona. Tras 20 años siguiendo a 180 machos con emisores, el Museo Nacional de Ciencias Naturales (CSIC) vio que los migrantes mueren por choque con tendidos eléctricos tres veces más que los sedentarios (21,3 % frente a 6,3 %). Y cada vez hay más machos sedentarios: del 17 % en 1997 al 45 %.",
+      "fuente": {
+        "institucion": "MNCN-CSIC",
+        "fecha": "12/09/2016",
+        "detalle": "Conservation Biology",
+        "url": "https://cdn.agenciasinc.es/print/104728"
+      },
+      "articuloOriginal": "Los tendidos eléctricos ponen en riesgo la migración de las aves"
+    },
+    {
+      "id": "milano",
+      "titulo": "El milano negro mejora como viajero con la edad",
+      "texto": "Un estudio publicado en Nature siguió con transmisores por satélite a 92 milanos negros durante 364 viajes entre Europa, donde crían, y África, donde pasan el invierno. Con los años mejoran mucho en afrontar vientos en contra y laterales, sobre todo en los primeros siete años de vida. Los autores lo explican porque los menos hábiles mueren y los que sobreviven aprenden. Entender cómo afectan el clima y la actividad humana a los jóvenes ayudaría a prever el futuro de otras migratorias amenazadas.",
+      "fuente": {
+        "institucion": "CSIC",
+        "fecha": "25/09/2014",
+        "detalle": "Nature",
+        "url": "https://cdn.agenciasinc.es/print/58030"
+      },
+      "articuloOriginal": "La supervivencia migratoria de las aves depende de su capacidad para adaptarse a las condiciones adversas"
+    },
+    {
+      "id": "atlas",
+      "titulo": "Primer atlas de las aves de invierno en España",
+      "texto": "En invierno, la península recibe aves del centro y norte de Europa, como grullas, gansos o el pinzón real. SEO/BirdLife presentó en 2013 el primer atlas nacional de aves invernantes: tres años de trabajo, datos de 407 especies y unos 2.600 ornitólogos. Una conclusión: la variedad de aves en invierno depende más de los usos del suelo que del clima, y las zonas con más tipos de ambientes tienen más especies.",
+      "fuente": {
+        "institucion": "",
+        "fecha": "31/05/2013",
+        "url": "https://cdn.agenciasinc.es/print/46530"
+      },
+      "articuloOriginal": "Crean el primer atlas de la distribución de aves en invierno en España"
+    },
+    {
+      "id": "dehesa",
+      "titulo": "¿Qué ganado cuida mejor la dehesa?",
+      "texto": "Las dehesas ocupan unos 3,5 millones de hectáreas, el 20 % de la superficie forestal española, sobre todo en el suroeste, y necesitan pastoreo para mantenerse. Un equipo de la Universidad Politécnica de Madrid y Stanford comparó tres manejos en dehesas del centro peninsular. Con vacas había menos de 1,25 plántulas de encina por cada 100 m²; con ovejas, el triple; con ciervos a baja densidad, hasta cinco veces más. Los matorrales protegían a las plántulas pequeñas.",
+      "fuente": {
+        "institucion": "UPM",
+        "fecha": "25/05/2016",
+        "detalle": "Forest Ecology and Management",
+        "url": "https://cdn.agenciasinc.es/print/102866"
+      },
+      "articuloOriginal": "Las ovejas producen menos daños en la dehesa mediterránea que las vacas",
+      "nota": "Derechos: UPM"
+    },
+    {
+      "id": "bellota",
+      "titulo": "Las dos caras de la bellota",
+      "texto": "La encina es uno de los árboles más típicos del suroeste peninsular, y la mayoría de los encinares son dehesas transformadas por el ser humano. Según el reportaje (datos de 2011), entre los años 50 y 80 se arrancaron en Extremadura más de ocho millones de encinas. Hoy preocupan la falta de encinas jóvenes y la «seca». La bellota alimenta a especies como las grullas: el 70 % de las grullas europeas pasa el invierno en la Península, siempre cerca de encinares.",
+      "fuente": {
+        "institucion": "Adeline Marcos",
+        "fecha": "03/06/2011",
+        "url": "https://cdn.agenciasinc.es/print/30156"
+      },
+      "articuloOriginal": "Las dos caras de la bellota"
+    },
+    {
+      "id": "lince",
+      "titulo": "El lince ibérico y el clima",
+      "texto": "En 2013 se estimaban entre 250 y 300 linces libres, en dos grupos del suroeste peninsular. Un estudio de Nature Climate Change liderado por el CSIC avisó de que el calentamiento podría volver hostiles esas zonas y llevar a la especie a desaparecer en unos 50 años, pero que elegir nuevos hábitats permitiría llegar a casi 900 ejemplares a comienzos del siglo XXII, con más de 40 áreas aptas a partir de 2050. Dato posterior: SINC citaba en 2024 unos 1.600 linces libres.",
+      "fuente": {
+        "institucion": "CSIC",
+        "fecha": "22/07/2013",
+        "detalle": "Nature Climate Change; y SINC · 06/03/2024",
+        "url": "https://cdn.agenciasinc.es/print/47720",
+        "url2": "https://cdn.agenciasinc.es/print/136225"
+      },
+      "articuloOriginal": "El lince podría extinguirse en 50 años si no se protege frente al cambio climático (2013) · El lince ibérico también se infecta por el virus de la covid-19 (2024)"
+    },
+    {
+      "id": "peces",
+      "titulo": "Los peces de nuestros ríos: valiosos y amenazados",
+      "texto": "Según Benigno Elvira, experto en peces ibéricos de la Universidad Complutense (datos de 2008), casi todos los peces autóctonos de los ríos españoles están amenazados por la degradación del hábitat y las especies introducidas: unas 25 especies exóticas, una de cada tres. Muchas especies son propias de una sola cuenca: la del Guadiana no es la misma que la del Duero o el Tajo. Las presas son un gran obstáculo y los pasos para peces no siempre bastan.",
+      "fuente": {
+        "institucion": "DiCYT",
+        "fecha": "04/07/2008",
+        "url": "https://cdn.agenciasinc.es/print/3538"
+      },
+      "articuloOriginal": "La degradación del hábitat y las especies introducidas amenazan a casi todos los peces autóctonos de ríos españoles"
+    },
+    {
+      "id": "estrellas",
+      "titulo": "Cada vez se ven menos estrellas",
+      "texto": "Entre 2011 y 2022, más de 51.000 observaciones a simple vista de voluntarios de todo el mundo (plataforma Globe at Night) mostraron que el cielo nocturno brilla cada año un 9,6 % más por la luz artificial, mucho más de lo que estimaban los satélites, que a menudo no detectan la luz de los LED. A ese ritmo, un niño que al nacer ve 250 estrellas verá unas 100 al cumplir 18. El autor, Christopher Kyba, recuerda que más luz no mejora la visibilidad: conviene iluminar solo donde hace falta, solo el tiempo necesario y evitar la luz azul.",
+      "fuente": {
+        "institucion": "Enrique Sacristán",
+        "fecha": "enero de 2023",
+        "detalle": "Science",
+        "url": "https://www.agenciasinc.es/Noticias/Cada-vez-vemos-menos-estrellas-en-el-cielo"
+      },
+      "articuloOriginal": "Cada vez vemos menos estrellas en el cielo"
+    },
+    {
+      "id": "arboles",
+      "titulo": "Los árboles, aliados contra el calor urbano",
+      "texto": "En 93 ciudades europeas, más del 4 % de las muertes de verano se deben a la isla de calor urbana: unas 6.700 muertes prematuras en el verano de 2015, con ciudades 1,5 grados más calientes de media que su entorno. Un estudio del ISGlobal (The Lancet) calculó que con un 30 % de superficie cubierta por copas de árboles se habría evitado un tercio (2.644). Entre las más afectadas están Barcelona, Málaga, Palma, Madrid, Sevilla y Valencia, con poca cobertura arbórea. Los autores insisten en cuidar los árboles que ya hay, porque los nuevos tardan en crecer.",
+      "fuente": {
+        "institucion": "ISGlobal · Adhik Arrilucea",
+        "fecha": "febrero de 2023",
+        "detalle": "The Lancet",
+        "url": "https://www.agenciasinc.es/Noticias/Plantar-mas-arboles-en-la-ciudad-puede-reducir-en-un-tercio-las-muertes-por-calor"
+      },
+      "articuloOriginal": "Plantar más árboles en la ciudad puede reducir en un tercio las muertes por calor"
+    },
+    {
+      "id": "caminar",
+      "titulo": "¿Qué hace que caminemos más en la ciudad?",
+      "texto": "Un estudio del ISGlobal con 7.875 adultos de siete ciudades europeas (Amberes, Barcelona, Londres, Örebro, Roma, Viena y Zúrich) vio que quienes viven en barrios bien comunicados en transporte público y con más viviendas y servicios caminan un 12 % más de minutos por semana. La OMS recomienda al menos 150 minutos semanales de actividad moderada, y caminar cuenta. En Barcelona se caminó más (259 minutos por semana de media); en Amberes, menos (50), porque allí se usa mucho la bicicleta.",
+      "fuente": {
+        "institucion": "ISGlobal",
+        "fecha": "18/09/2019",
+        "detalle": "Environmental Health Perspectives",
+        "url": "https://cdn.agenciasinc.es/print/120175"
+      },
+      "articuloOriginal": "¿Cómo se pueden fomentar en las ciudades los desplazamientos a pie?"
+    },
+    {
+      "id": "barrios",
+      "titulo": "Barrios con vida, mayores que caminan más",
+      "texto": "Una encuesta a 12.000 personas de 164 municipios del área de Barcelona comparó barrios «vitales» (con servicios cerca y gente por la calle) y «no vitales». Los mayores de 65 de los barrios vitales hacen a pie el 76,7 % de sus desplazamientos (56,8 % en los otros) y usan el coche en el 10,2 % (20,3 %). Caminan unos 4,8 minutos más al día, casi 34 más a la semana. La OMS aconseja andar 30 minutos al día para envejecer de forma activa y saludable.",
+      "fuente": {
+        "institucion": "UAB",
+        "fecha": "01/10/2015",
+        "detalle": "Social Science & Medicine",
+        "url": "https://cdn.agenciasinc.es/print/90566"
+      },
+      "articuloOriginal": "Vivir en barrios ‘caminables’ favorece un envejecimiento saludable"
+    }
+  ]
+}
